@@ -1,0 +1,40 @@
+{
+  "name": "netwatch-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "ts-electron": "tsc -p tsconfig.electron.json",
+    "electron:dev": "npm run ts-electron && concurrently \"npm run dev\" \"wait-on tcp:5173 && electron .\""
+  },
+  "dependencies": {
+    "@types/d3-geo": "^3.1.0",
+    "@types/d3-scale": "^4.0.9",
+    "@types/react-simple-maps": "^3.0.6",
+    "clsx": "^2.0.0",
+    "country-flag-icons": "^1.6.4",
+    "d3-geo": "^3.1.1",
+    "d3-scale": "^4.0.2",
+    "lucide-react": "^0.263.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-simple-maps": "^3.0.0",
+    "recharts": "^2.7.2",
+    "tailwind-merge": "^1.14.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^4.0.3",
+    "autoprefixer": "^10.4.14",
+    "concurrently": "^8.2.0",
+    "electron": "^39.2.7",
+    "postcss": "^8.4.27",
+    "tailwindcss": "^3.3.3",
+    "typescript": "^5.0.2",
+    "vite": "^7.3.0",
+    "wait-on": "^7.0.1"
+  }
+}
